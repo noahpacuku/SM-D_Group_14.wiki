@@ -1,0 +1,53 @@
+Attached are the following:
+* Use case scenarios
+   Client
+S_U1 Client is not logged in
+1.	Client can see all products available for sale
+2.	Client can see all products out of stock at the moment (if they’re still up on the site)
+3.	Client can access the helper AI 
+4.	Client can start the registration process or sign in to an  existing account
+5.	Client can see the technician services offered but cannot make appointments
+6.	Client can see a timeline of previous giveaways/events but cannot become part of the upcoming ones
+S_U2 Client is registering 
+1.	Client clicks on the “registration” button
+2.	Client provides the requested information (name, contact information, payment options)
+3.	Client adds a password
+4.	Client clicks “Complete”
+S_U3 Client is signing in
+1.	Client clicks on the “sign in” button
+2.	Client enters their username and password
+3.	If they do not recall their password they click the “forgot my password” button and receive a new temporary password in their email
+4.	Client clicks the “Ok” button 
+S_U4 Client is signed in
+1.	Client can see all products available 
+2.	Client can see all products currently out of stock 
+3.	Client can request personalization’s
+4.	Client can request appointments with technicians
+5.	Client can enter giveaways
+6.	Client can try to join events
+7.	Clients can talk to customer service
+8.	Client can leave reviews on products or staff
+S_U5 Client adding to cart
+1.	Client chooses the products they like
+2.	Client clicks the “add to cart” button
+3.	Client is shown items other clients have often bought along with said product
+
+
+
+S_U6 Client checking out
+1.	Client finishes adding products to cart
+2.	Client clicks the “Your Cart” button
+3.	Client rechecks if they want to buy all the products in the cart
+4.	Client is asked to confirm their postal address
+5.	Client is presented a window with the total amount to be paid and is asked if they wish to proceed with making the payment with the card linked on their account
+6.	If the payment is confirmed the client will be informed on the date the items are expected to arrive, otherwise they’re asked to provide another payment method. If no such method is provided the client will be returned to their “Your Cart” menu
+
+
+* Client UC
+![2023-04-14 (1)](https://user-images.githubusercontent.com/102754957/232117873-5573cbec-1b9a-4e04-befe-e448a070a5df.png)
+
+* Registering Activity Diagram
+![Sign Up](https://user-images.githubusercontent.com/102754957/232118391-76736f6a-6c32-4a64-bfe5-6ddcd98ec29c.png)
+
+* Signing in Activity Diagram
+![Client Signed in](https://user-images.githubusercontent.com/102754957/232118532-4ff05294-248b-4fbd-b648-15c44adcc009.png)
