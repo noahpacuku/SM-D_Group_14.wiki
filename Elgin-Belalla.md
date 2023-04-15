@@ -61,6 +61,7 @@ Activity Diagram: Client adding to cart
 
 Activity Diagram: Client talking to customer service
 
-![image](https://user-images.githubusercontent.com/102756133/232238087-8612a904-75bd-4cae-847f-6cfed576ed57.png)
+![image](https://user-images.githubusercontent.com/102756133/232238615-6518eb1c-c8f0-406d-8d1d-a27a62ca7db0.png)
+
 
  
