@@ -1,4 +1,5 @@
 Client User Scenarios (continuation)
+
 US7: Entering Giveaways
 1.	Client will be presented with the product/s in giveaway as soon as entering the site.
 2.	Client can see the details on the giveaway such as the timeframe of applying and end-date.
