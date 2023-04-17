@@ -1,0 +1,82 @@
+Shopkeepers User Scenarios
+
+S_U1 Shopkeeper is signing in
+
+  1.Shopkeeper clicks on the "sign in" button
+  2.Shopkeeper enters their username and password
+  3.If they do not recall their password, they click the "forgot my 
+  password" button and receive a new temporary password in their email
+  4.Shopkeeper clicks the "Ok" button.
+
+S_U2 Shopkeeper is adding an item
+
+  1.Shopkeeper clicks on the "add item" button.
+  2.Shopkeeper provides the requested information: 
+    required -> name, image, item code, quantity, unit price, supplier 
+    information, purchase order number, date of purchase, location in 
+    the warehouse, expiration(if needed).
+    optional -> description, weight, dimensions. 
+  3.Shopkeeper clicks "Complete" button.
+ 
+S_U3 Shopkeeper is updating an item
+
+  1.Shopkeeper opens the wanted item page.
+  2.Shopkeeper clicks on the "Edit" button.
+  3.Shopkeeper makes changes to the item's information.
+  4.Shopkeeper clicks "Complete" button.
+  5.Shopkeeper is prompted to confirm their changes.
+
+S_U4 Shopkeeper is communicating with client
+
+  1.Shopkeeper will be presented with "Online Customers Waiting For 
+    Help" page as soon as entering the site, if none are waiting they 
+    will be presented with the contact information of clients requesting 
+    assistance.
+  2.Once connected with the client, shopkeeper will give continuous 
+    answers to the questions of the client.
+  3.When the information is received and the conversation is finished,
+    the interaction will be recorded and saved.
+ 
+S_U5 Shopkeeper is managing giveaways
+
+  1.Shopkeeper clicks on the "create giveaway" button.
+  2.Shopkeeper creates a plan for the giveaway, including the item or 
+  items to be given away, the quantity of items, and the timeframe for 
+  the giveaway.
+  3.As customers open the software, the system informs them of the 
+  giveaway and provides them with the necessary information about how to 
+  participate.
+  4.Shopkeeper evaluates the success of the giveaway by reviewing the participation 
+  rates, customer feedback, and any other relevant metrics, and saves this information
+  to inform future giveaways or promotional activities.
+
+S_U6 Shopkeeper is accepting personalizations:
+
+  1.Shopkeeper discusses the details of the personalization with the customer,
+    including the desired design, size, placement, and any other relevant specifications. 
+  2.Shopkeeper clicks on "add personalized item" button
+  3.Shopkeeper creates an order for the personalized product and enters the customer's
+    information, including their name, contact information, and payment details. 
+  4.Shopkeeper clicks on "forward to vendor" button
+  5.In the list of vendors, shopkeeper will click the appropriate one.
+  6.Shopkeeper will click "forward order" button.
+  7.Shopkeeper adds the item to the system.
+  8.When the item is ready, shopkeeper contacts the customer to let them know that 
+    their personalized product is ready for pickup or shipping.
+  9.After item is picked up, shopkeeper updates the item in the system.
+  
+ 
+* User Case Diagram: Shopkeeper
+<img width="329" alt="Use Case Shopkeeper" src="https://user-images.githubusercontent.com/127635818/232560429-5988b789-79ea-46d3-9957-cfc6dfacd541.png">
+
+* Activity Diagram: Client Entering Giveaways
+<img width="603" alt="Activity Diagram #1" src="https://user-images.githubusercontent.com/127635818/232560622-dccaa6be-8814-45b8-87d9-a62d37ea10fd.png">
+
+* Activity Diagram: Client Requesting Personalizations
+<img width="592" alt="Activity Diagram #2" src="https://user-images.githubusercontent.com/127635818/232560742-a0200164-93b2-4e90-b498-a40709b8fea7.png">
+
+
+
+
+
+
