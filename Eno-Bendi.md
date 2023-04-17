@@ -2,11 +2,11 @@ Shopkeepers User Scenarios
 
 S_U1 Shopkeeper is signing in
 
-  1.Shopkeeper clicks on the "sign in" button
-  2.Shopkeeper enters their username and password
-  3.If they do not recall their password, they click the "forgot my 
-  password" button and receive a new temporary password in their email
-  4.Shopkeeper clicks the "Ok" button.
+1.   1.Shopkeeper clicks on the "sign in" button
+1.   2.Shopkeeper enters their username and password
+1.   3.If they do not recall their password, they click the "forgot my 
+1.   password" button and receive a new temporary password in their email
+1.   4.Shopkeeper clicks the "Ok" button.
 
 S_U2 Shopkeeper is adding an item
 
