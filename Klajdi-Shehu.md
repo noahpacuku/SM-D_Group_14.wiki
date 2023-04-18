@@ -2,12 +2,12 @@ Music guest scenarios.
 
 S_M1 Music guest signing in.
 
-  1- The musician visits the website and navigates to the registration page.
+  1- The musician visits the website and navigates to the registration page. 
 
-  2- The musician clicks on the "Sign up" button, and it will be directed to a form that they need
+2- The musician clicks on the "Sign up" button, and it will be directed to a form that they need
 to fill out.
 
-  3- The form asks for information such as the musician's name, contact information, band
+3- The form asks for information such as the musician's name, contact information, band
 name, genre, and link to their YouTube channel or website.
 
   4- The musician fills out the form and after completing all the questions, clicks on the "Send"
