@@ -63,5 +63,8 @@ Activity Diagram: Client talking to customer service
 
 ![image](https://user-images.githubusercontent.com/102756133/232238615-6518eb1c-c8f0-406d-8d1d-a27a62ca7db0.png)
 
+State diagram: Client
 
- 
+![State diagram client](https://user-images.githubusercontent.com/102756133/232757954-2a98d3ec-b079-4de1-8566-c61ae7044496.png)
+
+
