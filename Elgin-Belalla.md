@@ -67,4 +67,8 @@ State diagram: Client
 
 ![State diagram client](https://user-images.githubusercontent.com/102756133/232757954-2a98d3ec-b079-4de1-8566-c61ae7044496.png)
 
+State diagram: Payment
+
+![state diagram payment](https://user-images.githubusercontent.com/102756133/232828521-87697b36-7acb-4ad4-84bf-b8008b77093a.png)
+
 
