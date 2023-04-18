@@ -62,3 +62,9 @@ S_U6 Client checking out
 
 * Signing in Activity Diagram
 ![Client Signed in](https://user-images.githubusercontent.com/102754957/232118532-4ff05294-248b-4fbd-b648-15c44adcc009.png)
+
+* Ordering State Diagram
+![stated](https://user-images.githubusercontent.com/102754957/232723870-842ec843-438d-41d4-952a-b1bcc0bd1fe7.jpg)
+
+* Personalization State Diagram
+![personalization (1)](https://user-images.githubusercontent.com/102754957/232724136-1db6bcd8-a8e3-4a83-b6f3-12cbd4f180a1.jpg)
