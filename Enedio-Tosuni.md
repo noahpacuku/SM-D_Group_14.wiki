@@ -1,5 +1,5 @@
-Attached are the following :Use case scenarious Technician.
-T_U1 Technician is signing in
+Attached are the following: Use case scenarios Technician.
+* T_U1 Technician is signing in
 
 1.Technician clicks on the "sign in" button.
 2.Technician enters their username and password.
