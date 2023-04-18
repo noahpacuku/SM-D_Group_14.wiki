@@ -1,36 +1,71 @@
 Music guest scenarios.
 
-S_U1 Music guest signing in.
+S_M1 Music guest signing in.
 
   1- The musician visits the website and navigates to the registration page.
+
   2- The musician clicks on the "Sign up" button, and it will be directed to a form that they need
 to fill out.
+
   3- The form asks for information such as the musician's name, contact information, band
 name, genre, and link to their YouTube channel or website.
+
   4- The musician fills out the form and after completing all the questions, clicks on the "Send"
 button.
+
   5- The system verifies the identity of the musician and if the data provided are correct.
+
   6- The musician receives a confirmation email from the website.
 
-S_U2 Music guest joining event.
+S_M2 Music guest joining event.
 
   1- The music guest receives an email from website with the details of the live music event,
 including the date, time, location.
+
   2- The guest confirms their attendance by replying to the email.
+
   3- The event organizer sends an email or message to the guest and providing any further
 information about the event, such as any additional acts, dress code, or parking
 information etc.
+
   4- On the day of the event, the guest arrives at the venue, checks in, and can perform on the
 scene.
 
-S_U3 Musis guest hosting events
+S_M3 Musis guest hosting events
 
   1- The music guest after confirms his participation can see on the website 2 options “Update
 Events” and “Cancel event”.
+
   2- The "Update Event" use case allows the music guest to modify the details of the event
 after it has been created (name, date, location, time).
+
   3- The Cancel Event" use case allows the music guest to cancel an event if necessary.
+
   4- Music guest can host a virtual concert through a website.
+
   5- The music guest visits "Host an Event" page which allows him to host virtual concerts.
+
   6- On the day of the event, the music guest logs into the streaming platform and performs
 their concert for attendees who have purchased tickets.
+
+   -User case diagram: Music guest
+
+
+![image](https://user-images.githubusercontent.com/105676342/232741741-0d5f0f02-395b-4323-aa8f-fc67f7666111.png)
+
+
+
+   -Activity diagrams: client recieving orders
+
+![image](https://user-images.githubusercontent.com/105676342/232742548-2f411c70-ed00-464c-9f87-2bfcf3981bed.png)
+   
+   -Activity digrams: Payment process
+
+
+![image](https://user-images.githubusercontent.com/105676342/232743106-b118ab26-c736-4180-a450-69ca22cf160c.png)
+
+
+
+
+
+
