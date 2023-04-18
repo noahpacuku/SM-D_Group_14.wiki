@@ -1,26 +1,26 @@
 Attached are the following: Use case scenarios Technician.
 * T_U1 Technician is signing in
 
-1.Technician clicks on the "sign in" button.
-2.Technician enters their username and password.
-3.If they do not recall their password, they click the "forgot my password" button and receive a new temporary password in their email.
-4.Technician clicks the "Ok" button.
+1.  Technician clicks on the "sign in" button.
+2. Technician enters their username and password.
+3. If they do not recall their password, they click the "forgot my password" button and receive a new temporary password in their email.
+4. Technician clicks the "Ok" button.
 
-T_U2 Technician is adding dates/hours available
+* T_U2 Technician is adding dates/hours available
 
-1.Technician logs into their scheduling system using their credentials.
-2.They navigate to the "Availability" section of the system.
-3.Technician selects the dates they are available to work from the calendar and marks them as available.
-4.They enter the hours they are available to work on each day.
-5.Technician clicks on the "Save" button to add their availability to the system.
+1. Technician logs into their scheduling system using their credentials.
+2. They navigate to the "Availability" section of the system.
+3. Technician selects the dates they are available to work from the calendar and marks them as available.
+4. They enter the hours they are available to work on each day.
+5. Technician clicks on the "Save" button to add their availability to the system.
 
-T_U3 Technician is accepting appointments
+* T_U3 Technician is accepting appointments
 
-1.Technician logs into their scheduling system using their credentials.
-2.They navigate to the "Appointments" section of the system.
-3.Technician sees a list of available appointments and selects the one they want to accept.
-4.They click the "Accept" button to confirm the appointment.
-5.The appointment is added to their calendar and the customer is notified.
+1. Technician logs into their scheduling system using their credentials.
+2. They navigate to the "Appointments" section of the system.
+3. Technician sees a list of available appointments and selects the one they want to accept.
+4. They click the "Accept" button to confirm the appointment.
+5. The appointment is added to their calendar and the customer is notified.
 
 * Technician UC
 
