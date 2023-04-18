@@ -19,14 +19,14 @@ Attached are the following: Use case scenarios Technician.
 1. Technician logs into their scheduling system using their credentials.
 2. They navigate to the "Appointments" section of the system.
 3. Technician sees a list of available appointments and selects the one they want to accept.
-4. They click the "Accept" button to confirm the appointment.
+4. They click the "Accept" button to confirm the appointment or "Reject" button to decline it. If they choose to reject the appointment ,the system will remove it from their calendar and notify the costumer.
 5. The appointment is added to their calendar and the customer is notified.
 
 * Technician UC
 
 ![useCaseEno1](https://user-images.githubusercontent.com/128318494/232700390-37339222-e0e0-46ee-9934-9dded785b2b9.jpg)
 * Client making appointments with technician Activity Diagram
-![ActivityCaseEno](https://user-images.githubusercontent.com/128318494/232700843-83dae5be-15c3-444f-bdac-76b54790f471.jpg)
+![EnoActivityDiagram](https://user-images.githubusercontent.com/128318494/232712749-e0e520b2-3b36-48c3-856f-632b7b615e8b.jpg)
 * Technician State Diagram
 ![StateDiagramsEno](https://user-images.githubusercontent.com/128318494/232700990-2934dd04-caa5-456d-8020-b5259ea177cf.jpg)
 
