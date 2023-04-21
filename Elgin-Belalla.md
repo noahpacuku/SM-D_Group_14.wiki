@@ -71,4 +71,7 @@ State diagram: Payment
 
 ![state diagram payment](https://user-images.githubusercontent.com/102756133/232828521-87697b36-7acb-4ad4-84bf-b8008b77093a.png)
 
+Use Case Extended: Guest Client
+
+[Use case extended Elgin Belalla.pdf](https://github.com/npacuku21/SM-D_Group_14/files/11298234/Use.case.extended.Elgin.Belalla.pdf)
 
