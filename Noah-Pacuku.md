@@ -52,9 +52,16 @@ S_U6 Client checking out
 6.	If the payment is confirmed the client will be informed on the date the items are expected to arrive, otherwise they’re asked to provide another payment method. If no such method is provided the client will be returned to their “Your Cart” menu
 
 
+Requirements 27-40 on Chapter 3
+
 * Client UC
 
 ![2023-04-14 (1)](https://user-images.githubusercontent.com/102754957/232117873-5573cbec-1b9a-4e04-befe-e448a070a5df.png)
+
+*General UC 
+
+![C6B5B244-CAF7-4AAC-967D-9525606676AB](https://user-images.githubusercontent.com/102754957/233747358-39af3305-536d-4464-a8fa-22a07b82557a.jpg)
+
 
 * Registering Activity Diagram
 
@@ -71,3 +78,5 @@ S_U6 Client checking out
 * Personalization State Diagram
 
 ![personalization (1)](https://user-images.githubusercontent.com/102754957/232724136-1db6bcd8-a8e3-4a83-b6f3-12cbd4f180a1.jpg)
+
+Use Case explanations 1.1-1.12
