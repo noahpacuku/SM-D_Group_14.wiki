@@ -64,7 +64,8 @@ S_U6 Shopkeeper is accepting personalizations:
 * Activity Diagram: Shopkeeper Sending Personalized Orders
 <img width="689" alt="Activity Diagram #3" src="https://user-images.githubusercontent.com/127635818/232710222-03f1f1dc-41e9-4d11-83bb-75fe5a46a270.png">
 
-
+* State Diagram: Shopkeeper
+<img width="500" alt="State Diagram #1" src="https://user-images.githubusercontent.com/127635818/235252578-86165b2c-d1b2-4e64-b318-2bc4805b1761.png">
 
 
 
