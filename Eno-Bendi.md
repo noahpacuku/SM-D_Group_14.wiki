@@ -53,7 +53,7 @@ S_U6 Shopkeeper is accepting personalizations:
   
  
 * User Case Diagram: Shopkeeper
-<img width="329" alt="Use Case Shopkeeper" src="https://user-images.githubusercontent.com/127635818/232560429-5988b789-79ea-46d3-9957-cfc6dfacd541.png">
+<img width="400" alt="Use Case Shopkeeper" src="https://user-images.githubusercontent.com/127635818/235244097-697c9318-a341-4fb3-b3b9-3c188168032f.png">
 
 * Activity Diagram: Client Entering Giveaways
 <img width="603" alt="Activity Diagram #1" src="https://user-images.githubusercontent.com/127635818/232560622-dccaa6be-8814-45b8-87d9-a62d37ea10fd.png">
