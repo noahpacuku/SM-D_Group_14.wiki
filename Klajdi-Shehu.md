@@ -51,7 +51,9 @@ their concert for attendees who have purchased tickets.
    -User case diagram: Music guest
 
 
-![image](https://user-images.githubusercontent.com/105676342/232741741-0d5f0f02-395b-4323-aa8f-fc67f7666111.png)
+  
+![image](https://user-images.githubusercontent.com/105676342/236703970-70c07bec-459c-4ba6-8866-e8b4d2bb7f55.png)
+
 
 
 
@@ -61,8 +63,8 @@ their concert for attendees who have purchased tickets.
    
    -Activity digrams: Payment process
 
+![image](https://user-images.githubusercontent.com/105676342/236704820-2366e1b1-85f2-4a2c-bba2-68cd8a51ca52.png)
 
-![image](https://user-images.githubusercontent.com/105676342/232743106-b118ab26-c736-4180-a450-69ca22cf160c.png)
 
 
 
