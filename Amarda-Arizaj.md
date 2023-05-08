@@ -39,3 +39,11 @@ S_U7 Admin is seeing data on staff
 S_U8 Admin is seeing reviews
 1. Admin clicks on the "Review" button.
 2. Admin checks the reviews of the shop.
+
+* Admin UC
+![use case](https://user-images.githubusercontent.com/103996350/236803425-5f31db0b-4ee3-4fe6-a2d4-061f3a4b8f2d.jpg)
+
+
+* Service Modification Activity Diagram
+![Activity Diagram](https://user-images.githubusercontent.com/103996350/236803644-8978fe00-8f7c-46a1-818e-bf60fc390556.jpg)
+
