@@ -65,6 +65,10 @@ their concert for attendees who have purchased tickets.
 
 ![image](https://user-images.githubusercontent.com/105676342/236704820-2366e1b1-85f2-4a2c-bba2-68cd8a51ca52.png)
 
+-State diagram:Music Guest
+ 
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/4ca5482a-309d-4bab-9ffe-74e57fce03a3)
+
 
 
 
