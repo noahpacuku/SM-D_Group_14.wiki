@@ -47,7 +47,7 @@ S_U8 Admin is seeing reviews
 3. Admin clicks on the "Back" button.
 
 * Admin UC
-![use case](https://user-images.githubusercontent.com/103996350/236803425-5f31db0b-4ee3-4fe6-a2d4-061f3a4b8f2d.jpg)
+![use case](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/419b1f6b-4ac5-4f66-88b7-23265d94c9f3)
 
 
 * Service Modification Activity Diagram
