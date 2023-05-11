@@ -45,5 +45,7 @@ S_U8 Admin is seeing reviews
 
 
 * Service Modification Activity Diagram
-![Activity Diagram](https://user-images.githubusercontent.com/103996350/236803644-8978fe00-8f7c-46a1-818e-bf60fc390556.jpg)
+![Activity Diagram (1)](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/773ac546-eea1-4a02-9891-7f14ccb49b37)
+
+
 
