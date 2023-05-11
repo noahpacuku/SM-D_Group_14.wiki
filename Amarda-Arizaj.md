@@ -20,6 +20,7 @@ S_U3 Admin is modifying an item
 S_U4 Admin is seeing data on sales
 1. Admin clicks on "Sales" button.
 2. Admin checks the data on sales.
+3. Admin clicks on the "Back" button.
 
 S_U5 Admin is organizing giveaways
 1. Admin clicks on the "organize giveaway" button.
@@ -34,11 +35,13 @@ S_U6 Admin is organizing events
 
 S_U7 Admin is seeing data on staff
 1. Admin clicks on the "Staff" button.
-2. Admin can see the data all staff members.
+2. Admin can see the data of all staff members.
+3. Admin clicks on the "Back" button.
 
 S_U8 Admin is seeing reviews
 1. Admin clicks on the "Review" button.
 2. Admin checks the reviews of the shop.
+3. Admin clicks on the "Back" button.
 
 * Admin UC
 ![use case](https://user-images.githubusercontent.com/103996350/236803425-5f31db0b-4ee3-4fe6-a2d4-061f3a4b8f2d.jpg)
