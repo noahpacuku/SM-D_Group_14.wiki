@@ -30,4 +30,6 @@ Attached are the following: Use case scenarios Technician.
 * Technician State Diagram
 ![StateDiagramsEno](https://user-images.githubusercontent.com/128318494/232700990-2934dd04-caa5-456d-8020-b5259ea177cf.jpg)
 
+Use Case explanations 4.1-4.5
+
 
