@@ -29,9 +29,9 @@ S_U5 Admin is organizing giveaways
 
 S_U6 Admin is organizing events
 1. Admin clicks on the "create event" button.
-2. Shopkeeper creates a plan for the event, including the artist or artists performing, and the timeframe for the event.
+2. Admin creates a plan for the event, including the artist or artists performing, and the timeframe for the event.
 3. As customers open the software, the system informs them of the event and provides them with the necessary information.
-4. Event evaluates the success of the event by reviewing the participation rates, customer feedback, and any other relevant metrics, and saves this information to inform future artists or events.
+4. Admin evaluates the success of the event by reviewing the participation rates, customer feedback, and any other relevant metrics, and saves this information to inform future artists or events.
 
 S_U7 Admin is seeing data on staff
 1. Admin clicks on the "Staff" button.
