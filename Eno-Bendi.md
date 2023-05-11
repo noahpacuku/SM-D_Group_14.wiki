@@ -67,5 +67,8 @@ S_U6 Shopkeeper is accepting personalizations:
 * State Diagram: Shopkeeper
 <img width="500" alt="State Diagram #1" src="https://user-images.githubusercontent.com/127635818/235252578-86165b2c-d1b2-4e64-b318-2bc4805b1761.png">
 
+Tables 3.1-3.6 of the extended user cases
+
+
 
 
