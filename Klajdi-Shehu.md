@@ -69,6 +69,8 @@ their concert for attendees who have purchased tickets.
  
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/4ca5482a-309d-4bab-9ffe-74e57fce03a3)
 
+Use Case explanations 5.1-5.6
+
 
 
 
