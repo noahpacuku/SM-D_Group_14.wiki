@@ -13,7 +13,7 @@ Topics Discussed: • Work division • Deadlines for all necessary work due thi
 Decisions Made: The work division and deadlines in which the materials were expected
 
 Tasks Assigned: 
-* Class diagrams:
+ Class diagrams:
 	Noah Pacuku -Eno Bendi	 client signed in-shopkeeper 
 	Elgin Belalla   	 client not signed in 
 	Noah Pacuku     	 Order + Bill 
@@ -23,7 +23,7 @@ Tasks Assigned:
 	Klajdi Shehu    	 Music guest
 	Eno Bendi		 Personalization
 
-* Sequence diagrams:
+ Sequence diagrams:
 	Elgin Belalla		client Sign in
 	Noah Pacuku 	        client Order
 	Elgin Belalla		client-shopkeeper Chat to shopkeeper
@@ -37,7 +37,7 @@ Tasks Assigned:
 	Klajdi Shehu	        Events
 			
 
-* Collaboration diagrams:
+ Collaboration diagrams:
 	Noah Pacuku         client log in
 	Eno Bendi           client add to cart
 	Elgin Belalla       client chats w/ shopkeeper
