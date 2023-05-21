@@ -56,5 +56,8 @@ S_U8 Admin is seeing reviews
 *Admin State Diagram
 ![Unnamed File(1)](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/3137ec22-d4df-4c65-97fb-c6a70936a27c)
 
+*Admin Sequence Diagram
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/45db5407-ad0f-49bc-8a9b-16cef414ebf7)
 
-
+*Shopkeeper Sequence Diagram
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/af97fb32-7530-485e-83d8-61c23eb33c98)
