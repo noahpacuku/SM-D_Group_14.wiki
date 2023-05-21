@@ -21,7 +21,7 @@ Tasks Assigned:
 	* Enedio Tosuni   	         Technician
 	* Amarda Arizaj   	         Admin
 	* Klajdi Shehu    	         Music guest
-	* Eno Bendi		 Personalization
+	* Eno Bendi		         Personalization
 
  * Sequence diagrams:
 	* Elgin Belalla		client Sign in
@@ -39,20 +39,20 @@ Tasks Assigned:
 
 * Collaboration diagrams:
 	* Noah Pacuku         client log in
-	* Eno Bendi           client add to cart
+	* Elgin Belalla       client add to cart
 	* Elgin Belalla       client chats w/ shopkeeper
-	* Elgin Belalla       client chats w/ ai
+	* Eno Bendi           client chats w/ ai
         * Noah Pacuku         client order
 	* Eno Bendi           client requests personalization
 	* Enedio Tosuni       client requests appointment
-	* Enedio Tosuni     technician confirms appointment
-	* Amarda Arizaj     shopkeeper package + delivery
-	* Amarda Arizaj     shopkeeper/admin modify/add/delete items
-        * Klajdi Shehu      admin/shopkeeper/music guest Events
-	* Klajdi Shehu     admin/shopkeeper/client	Giveaways
+	* Enedio Tosuni       technician confirms appointment
+	* Amarda Arizaj       shopkeeper package + delivery
+	* Amarda Arizaj       shopkeeper/admin modify/add/delete items
+        * Klajdi Shehu        admin/shopkeeper/music guest Events
+	* Klajdi Shehu        admin/shopkeeper/client	Giveaways
 
 
 
 Time, Place, and Agenda for Next Meeting:
 
-The next meeting will be on the 21st of April 2023, at 11:00 at Mulliri Plus, to discuss what will be worked on next week
+The next meeting will be on the 21st of May 2023, at 11:00 at Mulliri Plus, to discuss what will be worked on next week
