@@ -72,3 +72,10 @@ S_U8 Admin is seeing reviews
 Shopkeeper Collaboration Diagram
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/cd2fd108-c9cb-4361-87d8-e2a7c9f69e03)
 
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/7f75575d-1fb8-455f-9d06-e9cea75c39cd)
+
+
+Amin Collaboration Diagram
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/62911634-bc9c-48bf-a505-6904dd94f8b5)
+
+
