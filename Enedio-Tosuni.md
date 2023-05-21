@@ -32,4 +32,21 @@ Attached are the following: Use case scenarios Technician.
 
 Use Case explanations 4.1-4.5
 
+*Sequence Diagram
+Client-Technician appointment:
+![EnoSeqAppoint](https://github.com/noahpacuku/SM-D_Group_14/assets/128318494/939aed04-5cd5-4dc0-98e2-f0ec4ededdf4)
+Client-Technician preparing packgage and delivery
+![enoSeqPreparation](https://github.com/noahpacuku/SM-D_Group_14/assets/128318494/e9cb09d8-87d4-4b96-9ce6-f10ef424440e)
+
+*Collaboration Diagram:
+Client request appointment:
+![EnedioCollaborationrequest](https://github.com/noahpacuku/SM-D_Group_14/assets/128318494/b6e67af6-f053-4ead-8757-62f142fb9d38)
+Technician confirms appointment
+![EnedioCollaborationconfirmation](https://github.com/noahpacuku/SM-D_Group_14/assets/128318494/4570e0e3-7ddd-41a4-8cf8-6cae34fce5b3)
+
+*Class Diagram:Technician
+![enoClasss](https://github.com/noahpacuku/SM-D_Group_14/assets/128318494/425972a4-88d6-469e-aa1c-a40c04712d68)
+
+
+
 
