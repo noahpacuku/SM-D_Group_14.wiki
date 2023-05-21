@@ -75,7 +75,9 @@ Shopkeeper Collaboration Diagram
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/7f75575d-1fb8-455f-9d06-e9cea75c39cd)
 
 
-Amin Collaboration Diagram
+Admin Collaboration Diagram
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/62911634-bc9c-48bf-a505-6904dd94f8b5)
 
 
+Admin Class Diagram
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/d2ecc22e-e8e3-4d18-bddc-7aeb500b0258)
