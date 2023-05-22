@@ -82,4 +82,5 @@ S_U8 Admin is seeing reviews
 
 
 * Admin Class Diagram
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/d2ecc22e-e8e3-4d18-bddc-7aeb500b0258)
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/b8f3f87b-0bf1-439f-8c87-c78b4b0dc17a)
+
