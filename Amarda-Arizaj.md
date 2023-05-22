@@ -46,12 +46,14 @@ S_U8 Admin is seeing reviews
 3. Admin replies to necessary reviews. 
 3. Admin clicks on the "Back" button.
 
-* Admin UC
 ![use case](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/419b1f6b-4ac5-4f66-88b7-23265d94c9f3)
+* Admin UC
+
 
 
 * Service Modification Activity Diagram
 ![Activity Diagram (1)](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/773ac546-eea1-4a02-9891-7f14ccb49b37)
+
 
 * Admin State Diagram
 ![Unnamed File(1)](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/3137ec22-d4df-4c65-97fb-c6a70936a27c)
