@@ -75,3 +75,31 @@ Use Case Extended: Guest Client
 
 [Use case extended Elgin Belalla.pdf](https://github.com/npacuku21/SM-D_Group_14/files/11298234/Use.case.extended.Elgin.Belalla.pdf)
 
+Class Diagram: Guest Client (Not signed In)
+
+![class client not signed in](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/0a88f64e-ea31-4219-899e-a483fd0c3e20)
+
+Class Diagram: General
+
+![class general](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/3dd5333f-800c-4c55-b3ae-a8daf87b60c3)
+
+Class Entity: Delivery
+
+![class delivery](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/03802b36-c891-42e4-8a20-073bf1ff30c5)
+
+Sequence Diagram: Log In
+
+![sequence log in](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/6a94e28a-9f50-46b4-b5f7-db668be5271d)
+
+Sequence Diagram: Contact Shopkeeper
+
+![sequence contact support](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/ddb87c43-dc0c-4c88-8d41-cf82a9583c73)
+
+Collaboration Diagram: Contact Shopkeeper
+
+![collab chat shopkeeper](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/5c60dd63-0e62-4fe9-85ea-ebef9b1b9ba3)
+
+Collaboration Diagram: Add to cart
+
+![collab add to cart](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/e55e07f8-0ad6-4946-9dac-9be09e9b4a01)
+
