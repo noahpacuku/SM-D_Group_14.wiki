@@ -80,3 +80,20 @@ Requirements 27-40 on Chapter 3
 ![personalization (1)](https://user-images.githubusercontent.com/102754957/232724136-1db6bcd8-a8e3-4a83-b6f3-12cbd4f180a1.jpg)
 
 Use Case explanations 1.1-1.12
+
+* Client logged in Class Diagram
+![client logged in-Page-1](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/4c43b65a-1337-4e34-ab85-29338fcb10ea)
+
+* Client making order and payment Class Diagram
+![s c order payment cd-Copy of Page-1 (1)](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/285b4a50-9a11-4282-8d3c-9244fecc9d76)
+
+* General Class Diagram
+![general-Page-1](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/d16e5afa-317b-4098-a644-a506823a7e4f)
+
+* Order and Payment Sequence Diagram
+![order and payment sequence](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/2aab2723-572f-4abc-903d-46b706974d50)
+
+* Shopkeeper modifying/adding/removing an item Sequence Diagram
+![Shopkeeper modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/71448ec4-1560-4e5a-b080-68f5cb57c8b5)
+
+*Admin modifying/adding/removing an item Sequence Diagram
