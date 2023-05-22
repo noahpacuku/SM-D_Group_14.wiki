@@ -96,4 +96,12 @@ Use Case explanations 1.1-1.12
 * Shopkeeper modifying/adding/removing an item Sequence Diagram
 ![Shopkeeper modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/71448ec4-1560-4e5a-b080-68f5cb57c8b5)
 
-*Admin modifying/adding/removing an item Sequence Diagram
+* Admin modifying/adding/removing an item Sequence Diagram
+![Admin modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/19f24feb-e8ab-41b0-82d4-4e9d1e897f09)
+
+* Sign in Communication Diagram
+![login collab diagram](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/22fb4ab4-83b4-4453-9ffc-fdacf42450e3)
+
+* Order and Payment Communication Diagram
+
+![order + payment communication](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/d4d2f511-931b-44bb-a926-9c8e98ca8c09)
