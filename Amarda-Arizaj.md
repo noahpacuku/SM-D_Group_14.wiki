@@ -53,31 +53,31 @@ S_U8 Admin is seeing reviews
 * Service Modification Activity Diagram
 ![Activity Diagram (1)](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/773ac546-eea1-4a02-9891-7f14ccb49b37)
 
-*Admin State Diagram
+* Admin State Diagram
 ![Unnamed File(1)](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/3137ec22-d4df-4c65-97fb-c6a70936a27c)
 
 
-*Admin Sequence Diagram
+* Admin Sequence Diagram
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/45db5407-ad0f-49bc-8a9b-16cef414ebf7)
 
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/bf74791d-0be5-46de-b007-c35bfd3a699c)
 
 
-*Shopkeeper Sequence Diagram
+* Shopkeeper Sequence Diagram
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/af97fb32-7530-485e-83d8-61c23eb33c98)
 
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/b696219e-d34a-41d4-ab3c-6739cdccd383)
 
 
-Shopkeeper Collaboration Diagram
+* Shopkeeper Collaboration Diagram
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/cd2fd108-c9cb-4361-87d8-e2a7c9f69e03)
 
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/7f75575d-1fb8-455f-9d06-e9cea75c39cd)
 
 
-Admin Collaboration Diagram
+* Admin Collaboration Diagram
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/62911634-bc9c-48bf-a505-6904dd94f8b5)
 
 
-Admin Class Diagram
+* Admin Class Diagram
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/d2ecc22e-e8e3-4d18-bddc-7aeb500b0258)
