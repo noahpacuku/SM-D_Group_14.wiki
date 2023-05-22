@@ -71,6 +71,47 @@ their concert for attendees who have purchased tickets.
 
 Use Case explanations 5.1-5.6
 
+Class diagram: Music guest
+
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/42ba2f9e-d656-4a99-94cf-34f393ee307b)
+
+Sequence diagram: Giveaways
+
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/4603ff78-43d8-4cad-b263-17be674b4e2f)
+
+Sequence diagram: Events
+
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/f4fe3e16-c69b-49e3-88de-935ca9ae743c)
+
+Collaboration diagram: Admin giveaways
+
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/3d05e838-86aa-4027-82d9-49f6a9ed42a2)
+
+Collaboration diagram: shopkeeper giveaways
+
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/bcb73395-06e3-46c8-8544-28908bf84b2b)
+
+Collaboration diagram: Client giveaways
+
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/fcdbd3a4-4c25-4282-b099-a03c9e5d314f)
+
+Collaboration diagram: Admin events
+
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/8b0cc335-ca32-467a-8bd1-29eaf5c8070f)
+
+Collaboration diagram: Shopkeeper evets
+
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/e0490a21-bd8b-4bbf-966d-f96db6f4c963)
+
+
+
+
+
+
+
+
+
+
 
 
 
