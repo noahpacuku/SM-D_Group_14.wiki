@@ -69,6 +69,29 @@ S_U6 Shopkeeper is accepting personalizations:
 
 Tables 3.1-3.6 of the extended user cases
 
+* Class diagrams:
+
+![1](https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/2d0bd6b5-ff32-4d4b-93bb-7e513a9ff7e7)
+
+(Worked with Noah Pacuku for the following):
+![5](https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/37e3df48-b9bc-439a-bc5e-b515cec40794)
+
+
+* Sequence diagram:
+
+![3](https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/c4b9dee0-ebfa-4438-b387-84dd17e781aa)
+
+* Collab diagrams: 
+
+![2](https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/13e2dbc8-2486-41bf-8f23-6afcb69b6d03)
+![4](https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/f0af3a22-df46-42d3-b448-a4270db67b44)
+
+
+
+
+
+
+
 
 
 
