@@ -88,7 +88,7 @@ Use Case explanations 1.1-1.12
 ![s c order payment cd-Copy of Page-1 (1)](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/285b4a50-9a11-4282-8d3c-9244fecc9d76)
 
 * General Class Diagram
-![general-Page-1](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/d16e5afa-317b-4098-a644-a506823a7e4f)
+![general-final](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/b21893fc-9b2b-49af-b6dd-8565fb166f46)
 
 * Order and Payment Sequence Diagram
 ![order and payment sequence](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/2aab2723-572f-4abc-903d-46b706974d50)
@@ -100,8 +100,10 @@ Use Case explanations 1.1-1.12
 ![Admin modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/19f24feb-e8ab-41b0-82d4-4e9d1e897f09)
 
 * Sign in Communication Diagram
-![login collab diagram](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/22fb4ab4-83b4-4453-9ffc-fdacf42450e3)
+![login collab diagram (1)](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/4eea7414-aab2-4db0-a5c5-513071ca2337)
+
 
 * Order and Payment Communication Diagram
 
-![order + payment communication](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/d4d2f511-931b-44bb-a926-9c8e98ca8c09)
+![order add to cart final collab](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/cadad04a-d3db-4279-ace1-c1f002941332)
+
