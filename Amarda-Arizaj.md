@@ -84,3 +84,7 @@ S_U8 Admin is seeing reviews
 * Admin Class Diagram
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/b8f3f87b-0bf1-439f-8c87-c78b4b0dc17a)
 
+
+Chapter 3:
+* Regulatory Requirements
+* Legislative Requirements
