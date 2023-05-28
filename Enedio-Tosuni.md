@@ -47,9 +47,9 @@ Technician confirms appointment
 *Class Diagram:Technician
 ![enoClasss](https://github.com/noahpacuku/SM-D_Group_14/assets/128318494/425972a4-88d6-469e-aa1c-a40c04712d68)
 
-# Dependability
-# Security Requirements
+*Dependability
 
+*Security Requirements
 
 
 
