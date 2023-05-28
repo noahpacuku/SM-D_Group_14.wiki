@@ -103,3 +103,4 @@ Collaboration Diagram: Add to cart
 
 ![collab add to cart](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/e55e07f8-0ad6-4946-9dac-9be09e9b4a01)
 
+Chapter 3: worked on legislative and accounting requirements
