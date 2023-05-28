@@ -103,6 +103,9 @@ Collaboration diagram: Shopkeeper evets
 
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/e0490a21-bd8b-4bbf-966d-f96db6f4c963)
 
+-Environmental Requirements 
+
+-Operational Requirements 
 
 
 
