@@ -107,3 +107,5 @@ Use Case explanations 1.1-1.12
 
 ![order add to cart final collab](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/cadad04a-d3db-4279-ace1-c1f002941332)
 
+* User Interface Requirements 
+* Domain Requirements 
