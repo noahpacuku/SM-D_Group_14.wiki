@@ -58,20 +58,16 @@ S_U8 Admin is seeing reviews
 * Admin State Diagram
 ![Unnamed File(1)](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/3137ec22-d4df-4c65-97fb-c6a70936a27c)
 
-
 * Admin Sequence Diagram
 ![Admin modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/db8f5de1-7e87-4745-a59c-f957a0e1e78f)
 
-
 * Shopkeeper Sequence Diagram
 ![Shopkeeper modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/c8e315c5-c51b-47ca-8e17-8b3d3ee194c3)
-
 
 * Shopkeeper Collaboration Diagram
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/cd2fd108-c9cb-4361-87d8-e2a7c9f69e03)
 
 ![shopkeeper modify](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/f8c0fee1-b820-4237-b5eb-6604255be9f8)
-
 
 * Admin Collaboration Diagram
 ![admin modify](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/3bbb470e-bb5d-496f-a07f-d4ddf415ed80)
