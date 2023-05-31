@@ -103,18 +103,22 @@ Use Case explanations 1.1-1.12
 ![order and payment sequence (1)](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/12459cd1-32b3-48de-8591-943355a3ea71)
 
 * Shopkeeper modifying items Sequence Diagram
-![Shopkeeper modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/35a7c1e1-26e8-4558-935b-3074b227b43c)
+![Shopkeeper modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/c38b2343-ee57-48dd-84c3-fd768340adf8)
+
+
 
 * Admin modifying items Sequence Diagram
-![Admin modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/06ea319d-7f90-4c8d-abc7-826d8417da55)
+![Admin modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/d0a7ed10-b150-4ddd-b050-49d6b40126b2)
+
 
 
 * Sign in Communication Diagram
-![order payment final collab](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/598bdc86-89ee-46bc-9bda-5e7eb2c86364)
+![login collab diagram (2)](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/5f9e7291-d24b-48e2-b88d-e1022a0fb2bd)
+
 
 
 * Order and Payment Communication Diagram
-![order payment final collab](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/00e59d21-5b1e-4f41-b8ee-432eaff15cda)
+![order payment final collab](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/598bdc86-89ee-46bc-9bda-5e7eb2c86364)
 
 
 * User Interface Requirements 
