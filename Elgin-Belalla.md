@@ -77,11 +77,11 @@ Use Case Extended: Guest Client
 
 Class Diagram: Guest Client (Not signed In)
 
-![class client not signed in](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/0a88f64e-ea31-4219-899e-a483fd0c3e20)
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/9e29c1d5-7438-445d-84b3-ce0b292aa464)
 
 Class Diagram: General
 
-![class general](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/3dd5333f-800c-4c55-b3ae-a8daf87b60c3)
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/adc9627f-d5a2-47f8-8745-a0a34d70deeb)
 
 Class Entity: Delivery
 
@@ -89,18 +89,22 @@ Class Entity: Delivery
 
 Sequence Diagram: Log In
 
-![sequence log in](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/6a94e28a-9f50-46b4-b5f7-db668be5271d)
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/3df58657-92e9-4e68-919b-4be8b0d94be8)
 
 Sequence Diagram: Contact Shopkeeper
 
-![sequence contact support](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/ddb87c43-dc0c-4c88-8d41-cf82a9583c73)
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/a4188412-c4d9-4e2b-8050-a17b2f8c4f6c)
 
 Collaboration Diagram: Contact Shopkeeper
 
-![collab chat shopkeeper](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/5c60dd63-0e62-4fe9-85ea-ebef9b1b9ba3)
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/9be1d23e-a714-4626-8a3b-f8d3079f6180)
 
 Collaboration Diagram: Add to cart
 
-![collab add to cart](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/e55e07f8-0ad6-4946-9dac-9be09e9b4a01)
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/2e94840d-a45c-474f-b1cc-83fe02ff95a9)
 
 Chapter 3: worked on legislative and accounting requirements
+
+Entity-Relationship Diagram
+
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/4938f9ff-cf9a-4a33-94fd-f66024bf46e0)
