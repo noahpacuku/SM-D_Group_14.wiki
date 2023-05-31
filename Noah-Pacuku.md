@@ -82,16 +82,25 @@ Requirements 27-40 on Chapter 3
 Use Case explanations 1.1-1.12
 
 * Client logged in Class Diagram
-![client logged in-Page-1](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/4c43b65a-1337-4e34-ab85-29338fcb10ea)
+![general-signed in (1)](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/d3f7401e-1ae5-49f5-ab12-c315ffded0b4)
+
 
 * Client making order and payment Class Diagram
-![s c order payment cd-Copy of Page-1 (1)](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/285b4a50-9a11-4282-8d3c-9244fecc9d76)
+![general-payment and delivery](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/6f9632c8-5d0e-4d79-8a9c-157ba618f9a6)
+
+* Event Class Diagram
+![general-event](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/ea442bb2-f236-4613-9cf2-47d63f2df011)
+
+* Giveaway Class Diagram
+![general-giveaway](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/2555636f-a645-4b18-adbf-1dd6f17d9054)
+
 
 * General Class Diagram
-![general-final](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/b21893fc-9b2b-49af-b6dd-8565fb166f46)
+![general-general](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/70497741-56f9-4b1c-baa8-d08ffd22596e)
+
 
 * Order and Payment Sequence Diagram
-![order and payment sequence](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/2aab2723-572f-4abc-903d-46b706974d50)
+![order and payment sequence (1)](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/504af86e-c347-4879-ad71-20dc78f1e77f)
 
 * Shopkeeper modifying/adding/removing an item Sequence Diagram
 ![Shopkeeper modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/71448ec4-1560-4e5a-b080-68f5cb57c8b5)
@@ -100,12 +109,14 @@ Use Case explanations 1.1-1.12
 ![Admin modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/19f24feb-e8ab-41b0-82d4-4e9d1e897f09)
 
 * Sign in Communication Diagram
-![login collab diagram (1)](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/4eea7414-aab2-4db0-a5c5-513071ca2337)
+![login collab diagram (2)](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/674c672a-40e6-4535-a7b0-52e3a951acec)
 
 
 * Order and Payment Communication Diagram
+![order payment final collab](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/00e59d21-5b1e-4f41-b8ee-432eaff15cda)
 
-![order add to cart final collab](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/cadad04a-d3db-4279-ace1-c1f002941332)
 
 * User Interface Requirements 
 * Domain Requirements 
+
+* Relational Schema
