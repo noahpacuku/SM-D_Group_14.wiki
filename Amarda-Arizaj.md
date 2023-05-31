@@ -60,29 +60,25 @@ S_U8 Admin is seeing reviews
 
 
 * Admin Sequence Diagram
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/45db5407-ad0f-49bc-8a9b-16cef414ebf7)
-
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/bf74791d-0be5-46de-b007-c35bfd3a699c)
+![Admin modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/db8f5de1-7e87-4745-a59c-f957a0e1e78f)
 
 
 * Shopkeeper Sequence Diagram
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/af97fb32-7530-485e-83d8-61c23eb33c98)
-
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/b696219e-d34a-41d4-ab3c-6739cdccd383)
+![Shopkeeper modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/c8e315c5-c51b-47ca-8e17-8b3d3ee194c3)
 
 
 * Shopkeeper Collaboration Diagram
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/cd2fd108-c9cb-4361-87d8-e2a7c9f69e03)
 
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/7f75575d-1fb8-455f-9d06-e9cea75c39cd)
+![shopkeeper modify](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/f8c0fee1-b820-4237-b5eb-6604255be9f8)
 
 
 * Admin Collaboration Diagram
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/62911634-bc9c-48bf-a505-6904dd94f8b5)
+![admin modify](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/3bbb470e-bb5d-496f-a07f-d4ddf415ed80)
 
 
-* Admin Class Diagram
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/b8f3f87b-0bf1-439f-8c87-c78b4b0dc17a)
+* General Admin Class Diagram
+![general-admin](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/ec122453-f5d6-4d37-9d87-6172dea69ec4)
 
 
 Chapter 3:
