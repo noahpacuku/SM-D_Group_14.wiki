@@ -76,7 +76,6 @@ S_U8 Admin is seeing reviews
 * Admin Collaboration Diagram
 ![admin modify](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/3bbb470e-bb5d-496f-a07f-d4ddf415ed80)
 
-
 * General Admin Class Diagram
 ![general-admin](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/ec122453-f5d6-4d37-9d87-6172dea69ec4)
 
