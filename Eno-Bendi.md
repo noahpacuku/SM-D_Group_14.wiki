@@ -74,17 +74,18 @@ Tables 3.1-3.6 of the extended user cases
 ![1](https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/2d0bd6b5-ff32-4d4b-93bb-7e513a9ff7e7)
 
 (Worked with Noah Pacuku for the following):
-![5](https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/37e3df48-b9bc-439a-bc5e-b515cec40794)
+![general-general](https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/d7302200-8d20-408c-aa87-a00b930a8dbb)
 
 
 * Sequence diagram:
 
 ![3](https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/c4b9dee0-ebfa-4438-b387-84dd17e781aa)
+<img width="900" alt="contactAi" src="https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/03fff69a-8fdf-4f11-999a-723613b696d7">
 
 * Collab diagrams: 
 
 ![2](https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/13e2dbc8-2486-41bf-8f23-6afcb69b6d03)
-![4](https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/f0af3a22-df46-42d3-b448-a4270db67b44)
+<img width="900" alt="contactAiCollab" src="https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/2678df96-b88a-47c3-8bcc-581ca6da93c8">
 
 
 * Performance Requirements
