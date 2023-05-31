@@ -45,7 +45,8 @@ Technician confirms appointment
 ![EnedioCollaborationconfirmation](https://github.com/noahpacuku/SM-D_Group_14/assets/128318494/4570e0e3-7ddd-41a4-8cf8-6cae34fce5b3)
 
 *Class Diagram:Technician
-![enoClasss](https://github.com/noahpacuku/SM-D_Group_14/assets/128318494/425972a4-88d6-469e-aa1c-a40c04712d68)
+![general-technician (1)](https://github.com/noahpacuku/SM-D_Group_14/assets/128318494/1697f55b-f69e-4ff0-bb3e-b65b9fa8912c)
+
 
 *Dependability
 
