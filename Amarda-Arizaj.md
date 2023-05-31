@@ -48,7 +48,8 @@ S_U8 Admin is seeing reviews
 
 
 * Admin UC
-![use case](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/419b1f6b-4ac5-4f66-88b7-23265d94c9f3)
+![use case](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/e36343f6-229c-46fa-94bf-f0d4b17760c4)
+
 
 
 * Service Modification Activity Diagram
@@ -59,10 +60,12 @@ S_U8 Admin is seeing reviews
 ![Unnamed File(1)](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/3137ec22-d4df-4c65-97fb-c6a70936a27c)
 
 * Admin Sequence Diagram
-![Admin modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/db8f5de1-7e87-4745-a59c-f957a0e1e78f)
+![Admin modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/70444c42-1efc-4146-aac0-508a8b6f9b58)
+
 
 * Shopkeeper Sequence Diagram
-![Shopkeeper modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/c8e315c5-c51b-47ca-8e17-8b3d3ee194c3)
+![Shopkeeper modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/17b12d48-302b-411c-a963-90c823d0ef87)
+
 
 * Shopkeeper Collaboration Diagram
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/cd2fd108-c9cb-4361-87d8-e2a7c9f69e03)
