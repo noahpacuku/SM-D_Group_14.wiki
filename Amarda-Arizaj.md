@@ -80,6 +80,8 @@ S_U8 Admin is seeing reviews
 * General Admin Class Diagram
 ![general-admin](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/ec122453-f5d6-4d37-9d87-6172dea69ec4)
 
+* Personalization BPMN
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/cc27aa07-8f5b-4203-a201-b360d2371c66)
 
 Chapter 3:
 * Regulatory Requirements
