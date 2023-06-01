@@ -53,4 +53,9 @@ Technician confirms appointment
 *Security Requirements
 
 
+*BPMN: Appointment Technician-Client
+![Bpmn](https://github.com/noahpacuku/SM-D_Group_14/assets/128318494/ea39e419-1b11-48f5-8418-cb060e2ee16f)
+
+
+
 
