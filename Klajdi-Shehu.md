@@ -92,7 +92,12 @@ Collaboration diagram: Events
 
 -Environmental Requirements 
 
--Operational Requirements 
+-Operational Requirements  
+
+-BPMN diagram: Add to card and payment 
+
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/faac11c1-6550-4dfb-95cb-985691ce957a)
+
 
 
 
