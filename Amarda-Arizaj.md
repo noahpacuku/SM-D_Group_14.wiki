@@ -48,6 +48,7 @@ S_U8 Admin is seeing reviews
 
 
 * Admin UC
+
 ![use case](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/e36343f6-229c-46fa-94bf-f0d4b17760c4)
 
 
@@ -60,10 +61,12 @@ S_U8 Admin is seeing reviews
 ![Unnamed File(1)](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/3137ec22-d4df-4c65-97fb-c6a70936a27c)
 
 * Admin Sequence Diagram
+
 ![Admin modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/70444c42-1efc-4146-aac0-508a8b6f9b58)
 
 
 * Shopkeeper Sequence Diagram
+
 ![Shopkeeper modifyaddchange sequencediagram](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/17b12d48-302b-411c-a963-90c823d0ef87)
 
 
