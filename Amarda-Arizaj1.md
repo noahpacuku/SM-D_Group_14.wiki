@@ -47,4 +47,5 @@ S_U8 Admin is seeing reviews
 3. Admin clicks on the "Back" button.
 
 * Admin UC
+
 ![use case](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/e36343f6-229c-46fa-94bf-f0d4b17760c4)
