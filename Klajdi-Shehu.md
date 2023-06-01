@@ -77,31 +77,18 @@ Class diagram: Music guest
 
 Sequence diagram: Giveaways
 
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/4603ff78-43d8-4cad-b263-17be674b4e2f)
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/fd48e23b-8e8d-41dc-98a8-2b516af15877)
 
 Sequence diagram: Events
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/175b0f14-12d2-4a15-a0c0-93572964896d)
 
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/f4fe3e16-c69b-49e3-88de-935ca9ae743c)
+Collaboration diagram: giveawy 
 
-Collaboration diagram: Admin giveaways
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/e5385d0a-2955-4d41-8c1b-4b4187600ef4)
 
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/3d05e838-86aa-4027-82d9-49f6a9ed42a2)
+Collaboration diagram: Events 
 
-Collaboration diagram: shopkeeper giveaways
-
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/bcb73395-06e3-46c8-8544-28908bf84b2b)
-
-Collaboration diagram: Client giveaways
-
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/fcdbd3a4-4c25-4282-b099-a03c9e5d314f)
-
-Collaboration diagram: Admin events
-
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/8b0cc335-ca32-467a-8bd1-29eaf5c8070f)
-
-Collaboration diagram: Shopkeeper evets
-
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/e0490a21-bd8b-4bbf-966d-f96db6f4c963)
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/b9edc526-a9f9-4aed-a298-9469fed7e433)
 
 -Environmental Requirements 
 
