@@ -108,3 +108,12 @@ Chapter 3: worked on legislative and accounting requirements
 Entity-Relationship Diagram
 
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/4938f9ff-cf9a-4a33-94fd-f66024bf46e0)
+
+Data Flow Diagram : Add to cart and make an order
+
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/3d3d05a2-7dff-4848-8be6-3625ed935b3d)
+
+Data Flow Diagram : Request a personalization order
+
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/ac7d9b07-aa3d-44a9-a267-4d184df543da)
+
