@@ -91,7 +91,12 @@ Tables 3.1-3.6 of the extended user cases
 * Performance Requirements
 * Environmental Requirements
 
+* DFD diagram - Make Appointment: 
+![dfd-makeAppointment](https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/a81f73d8-25c4-48a1-b12d-43304ab980a1)
 
+
+* Design Pattern - Shopkeeper: 
+![design-pattern](https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/84bafd1b-b1d0-49a7-be7a-67a44ec5aca7)
 
 
 
