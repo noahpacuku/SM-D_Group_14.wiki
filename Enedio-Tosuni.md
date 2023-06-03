@@ -56,6 +56,10 @@ Technician confirms appointment
 *BPMN: Appointment Technician-Client
 ![EnedioBPMN](https://github.com/noahpacuku/SM-D_Group_14/assets/128318494/b6388d50-dac2-47a0-a39f-a0a75cd821a8)
 
+*Technician
+![technician](https://github.com/noahpacuku/SM-D_Group_14/assets/128318494/26119e26-3949-4e0e-9587-e10b64e7c3e1)
+
+
 
 
 
