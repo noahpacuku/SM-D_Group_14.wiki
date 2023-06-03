@@ -126,3 +126,19 @@ Use Case explanations 1.1-1.12
 
 * Relational Schema
 ![relational schema](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/e36580e7-7edb-4943-9260-ce2dc40f8dff)
+
+* DFD Level 0
+![DFD-level 0](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/7eddee4f-f1d4-465c-b6af-6ff7423959e3)
+
+* DFD Level 1
+![DFD-level 1](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/f3ae622d-c3ae-45c7-bbfe-60894656cad1)
+
+Design Patterns
+* Signed in Client Homepage
+![clientsignedinvisual](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/5b6bd684-2e3e-4d51-8647-e1aa175afbe0)
+
+* Signed in Client Events
+![Events Client Orpheurs](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/ae1109b4-9685-44b0-bf18-32df7d78f321)
+
+* Signed in Client Giveaways
+![Giveaaway Client Orpheurs](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/5dcb55d4-b3db-4533-9df2-ba103a8469e6)
