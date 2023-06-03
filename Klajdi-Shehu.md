@@ -96,7 +96,11 @@ Collaboration diagram: Events
 
 -BPMN diagram: Add to card and payment 
 
-![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/faac11c1-6550-4dfb-95cb-985691ce957a)
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/faac11c1-6550-4dfb-95cb-985691ce957a) 
+
+Design patterns: MusicGuest 
+
+![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/33f66967-4b08-43ec-a909-4bbdcf73856f)
 
 
 
