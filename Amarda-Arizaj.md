@@ -89,3 +89,7 @@ S_U8 Admin is seeing reviews
 Chapter 3:
 * Regulatory Requirements
 * Legislative Requirements
+
+Chapter 5:
+
+![WhatsApp Image 2023-06-03 at 23 44 41](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/b366fda6-3641-4e8d-ac17-521f8fba2c0f)
