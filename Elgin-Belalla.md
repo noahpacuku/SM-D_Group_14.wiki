@@ -117,8 +117,9 @@ Data Flow Diagram : Request a personalization order
 
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/ac7d9b07-aa3d-44a9-a267-4d184df543da)
 
-Design Pattern: Client not signed-in
+Visualization: Client not signed-in
 
 ![WhatsApp Image 2023-06-03 at 23 38 44](https://github.com/noahpacuku/SM-D_Group_14/assets/102756133/7082f017-7341-4651-8e6e-20375fc58422)
 
-
+Singleton Pattern
+![designpattern singleton](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/c842b415-823e-48da-a5e2-80afc6b53b85)
