@@ -91,4 +91,9 @@ Chapter 3:
 * Legislative Requirements
 
 Chapter 5:
+![designpattern observer](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/a9f10f80-024d-4a96-8e29-653beb92822a)
+
+Appendix:
 ![WhatsApp Image 2023-06-03 at 23 44 41](https://github.com/noahpacuku/SM-D_Group_14/assets/103996350/b366fda6-3641-4e8d-ac17-521f8fba2c0f)
+
+
