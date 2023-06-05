@@ -95,7 +95,11 @@ Tables 3.1-3.6 of the extended user cases
 ![dfd-makeAppointment](https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/a81f73d8-25c4-48a1-b12d-43304ab980a1)
 
 
-* Design Pattern - Shopkeeper: 
+* Design Pattern - Builder: 
+![designpattern builder](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/fa6004aa-94b8-4c3c-83f1-a8eff528bb79)
+
+
+* Appendix: 
 ![design-pattern](https://github.com/noahpacuku/SM-D_Group_14/assets/127635818/84bafd1b-b1d0-49a7-be7a-67a44ec5aca7)
 
 
