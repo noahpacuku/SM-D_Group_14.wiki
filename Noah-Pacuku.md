@@ -142,3 +142,6 @@ Design Patterns
 
 * Signed in Client Giveaways
 ![Giveaaway Client Orpheurs](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/5dcb55d4-b3db-4533-9df2-ba103a8469e6)
+
+* State Pattern
+![state pattern](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/29988b02-6b59-4a27-8a9b-20a1e9cc9222)
