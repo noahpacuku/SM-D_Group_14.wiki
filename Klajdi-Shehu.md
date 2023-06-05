@@ -98,8 +98,11 @@ Collaboration diagram: Events
 
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/faac11c1-6550-4dfb-95cb-985691ce957a) 
 
-Design patterns: MusicGuest 
+Design patterns: Decorator
+![designpattern decorator](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/c9172e94-514b-4b76-b613-75795f6fe52b)
 
+ 
+Appendix: 
 ![image](https://github.com/noahpacuku/SM-D_Group_14/assets/105676342/33f66967-4b08-43ec-a909-4bbdcf73856f)
 
 
