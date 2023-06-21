@@ -91,6 +91,7 @@ Chapter 3:
 * Legislative Requirements
 
 Chapter 5:
+
 ![designpattern observer](https://github.com/noahpacuku/SM-D_Group_14/assets/102754957/a9f10f80-024d-4a96-8e29-653beb92822a)
 
 Appendix:
